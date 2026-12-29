@@ -15,6 +15,7 @@ I build cross-platform apps, automation tools, and self-hosted setups with AI ag
 | [p1s-3d-studio](https://github.com/Gray-0715/p1s-3d-studio) | AI agent toolkit and Blender MCP pipeline for generating, validating, and slicing Bambu Lab P1S prints. | Desktop CLI & Skill |
 | [agent-reach-watch](https://github.com/Gray-0715/agent-reach-watch) | Read-only social/web reader and local video watcher skill with contact sheets and offline transcripts. | CLI & Skill |
 | [RelayMo](https://github.com/Gray-0715/RelayMo) | Zero-dependency Python CLI and skill that sends messages and build files to Telegram. | CLI & Skill |
+| [google-colab-uncensored-ai](https://github.com/Gray-0715/google-colab-uncensored-ai) | Run uncensored 30B AI (Muse Glimmer 1.5) on Google Colab GPUs with a one-click Windows launcher & local OpenAI bridge. | Windows & Colab |
 
 ## Other Work
 
